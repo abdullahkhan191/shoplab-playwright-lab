@@ -2,7 +2,7 @@ const { test, expect } = require('@playwright/test');
 
 test('homepage opens', async ({ page }) => {
   await page.goto('/');
-  await expect(page).toHaveTitle('ShopLab Store');
+  await expect(page).toHaveTitle('ShopLab');
   await expect(page.getByRole('heading', { name: 'ShopLab' })).toBeVisible();
 });
 
