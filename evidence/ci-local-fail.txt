@@ -1,0 +1,126 @@
+
+Running 75 tests using 1 worker
+
+  x   1 [chromium] › tests\01-first.spec.js:3:1 › homepage opens (6.4s)
+  ok  2 [chromium] › tests\01-first.spec.js:10:1 › help page shows its heading (675ms)
+  ok  3 [chromium] › tests\02-locators.spec.js:3:1 › find a product and controls (880ms)
+  ok  4 [chromium] › tests\02-locators.spec.js:19:1 › role, nth, last, CSS and XPath locators (810ms)
+  ok  5 [chromium] › tests\03-actions.spec.js:3:1 › search and filter products (1.2s)
+  ok  6 [chromium] › tests\03-actions.spec.js:22:1 › unknown product shows "No products found" (799ms)
+  ok  7 [chromium] › tests\03-actions.spec.js:30:1 › double-click on the offer text changes nothing (748ms)
+  ok  8 [chromium] › tests\03-events.spec.js:3:1 › handle browser events (1.7s)
+  ok  9 [chromium] › tests\03-events.spec.js:30:1 › dismissing the dialog shows "Cancelled" (830ms)
+  ok 10 [chromium] › tests\04-assertions.spec.js:3:1 › verify cart subtotal and removal (1.1s)
+  ok 11 [chromium] › tests\04-assertions.spec.js:24:1 › checkout succeeds with one item in the cart (1.0s)
+  ok 12 [chromium] › tests\04-assertions.spec.js:36:1 › checkout is blocked for an empty cart (699ms)
+  ok 13 [chromium] › tests\04-assertions.spec.js:42:1 › quantity 6 is rejected and the total stays the same (932ms)
+  ok 14 [chromium] › tests\05-wait-navigation.spec.js:3:1 › wait for products and navigate (1.1s)
+  ok 15 [chromium] › tests\05-wait-navigation.spec.js:22:1 › account page asks a visitor to log in (793ms)
+Suite starts
+  ok 16 [chromium] › tests\06-hooks.spec.js:9:3 › ShopLab smoke suite › homepage @smoke (706ms)
+  ok 17 [chromium] › tests\06-hooks.spec.js:13:3 › ShopLab smoke suite › search @regression (937ms)
+Suite ends
+  ok 18 [chromium] › tests\06-hooks.spec.js:20:3 › ShopLab smoke suite › search for a missing product @negative (910ms)
+  ok 19 [chromium] › tests\07-codegen-reviewed.spec.js:3:1 › recorded cart search (874ms)
+  ok 20 [chromium] › tests\09-evidence.spec.js:3:1 › capture test evidence (999ms)
+  ok 21 [chromium] › tests\10-pom.spec.js:6:1 › login through page object (804ms)
+  ok 22 [chromium] › tests\10-pom.spec.js:14:1 › search, add and remove through page objects (971ms)
+  ok 23 [chromium] › tests\11-fixtures.spec.js:3:1 › login using custom fixture (835ms)
+  ok 24 [chromium] › tests\11-fixtures.spec.js:8:1 › built-in API fixture (71ms)
+  ok 25 [chromium] › tests\11-fixtures.spec.js:13:1 › cart using custom fixture (894ms)
+  ok 26 [chromium] › tests\12-ddt.spec.js:9:5 › DDT login › login data 1 (895ms)
+  ok 27 [chromium] › tests\12-ddt.spec.js:9:5 › DDT login › login data 2 (814ms)
+  ok 28 [chromium] › tests\12-ddt.spec.js:9:5 › DDT login › login data 3 (832ms)
+  ok 29 [chromium] › tests\12-ddt.spec.js:21:5 › DDT search › search for Laptop (762ms)
+  ok 30 [chromium] › tests\12-ddt.spec.js:21:5 › DDT search › search for Mouse (741ms)
+  ok 31 [chromium] › tests\12-ddt.spec.js:21:5 › DDT search › search for Keyboard (845ms)
+  ok 32 [chromium] › tests\12-ddt.spec.js:21:5 › DDT search › search for Camera (774ms)
+  ok 33 [chromium] › tests\12-ddt.spec.js:31:1 › empty login fields are stopped by field validation (942ms)
+  ok 34 [chromium] › tests\13-auth.spec.js:6:1 › save and reuse authenticated state (1.8s)
+  ok 35 [chromium] › tests\13-auth.spec.js:27:1 › account page without login (476ms)
+  ok 36 [chromium] › tests\13-auth.spec.js:32:1 › save state to a file and reuse it (1.5s)
+  ok 37 [chromium] › tests\14-mocking.spec.js:3:1 › mock product list (768ms)
+  ok 38 [chromium] › tests\14-mocking.spec.js:11:1 › mock empty list (611ms)
+  ok 39 [chromium] › tests\14-mocking.spec.js:17:1 › mock server error (683ms)
+  ok 40 [chromium] › tests\14-mocking.spec.js:26:3 › mock 404 response (673ms)
+  ok 41 [chromium] › tests\14-mocking.spec.js:26:3 › mock 401 response (593ms)
+  ok 42 [chromium] › tests\14-network.spec.js:3:1 › observe real response (719ms)
+  ok 43 [chromium] › tests\14-network.spec.js:12:1 › network failure (590ms)
+  ok 44 [chromium] › tests\14-network.spec.js:20:3 › loading state with a 1500 ms mocked delay (2.6s)
+  ok 45 [chromium] › tests\14-network.spec.js:20:3 › loading state with a 3000 ms mocked delay (4.0s)
+  ok 46 [chromium] › tests\15-api-crud.spec.js:3:1 › product CRUD workflow (117ms)
+  ok 47 [chromium] › tests\15-api-crud.spec.js:30:3 › POST with an empty name returns 400 (46ms)
+  ok 48 [chromium] › tests\15-api-crud.spec.js:30:3 › POST with a negative price returns 400 (34ms)
+  ok 49 [chromium] › tests\15-api-read.spec.js:3:1 › GET products (34ms)
+  ok 50 [chromium] › tests\15-api-read.spec.js:12:1 › GET missing product (22ms)
+  ok 51 [chromium] › tests\15-api-read.spec.js:18:1 › invalid login API (24ms)
+  ok 52 [chromium] › tests\15-api-read.spec.js:26:1 › GET product 2 (23ms)
+  ok 53 [chromium] › tests\15-api-read.spec.js:32:1 › valid login API (27ms)
+  ok 54 [chromium] › tests\17-responsive.spec.js:5:3 › desktop viewport 1366x768 (825ms)
+  ok 55 [chromium] › tests\17-responsive.spec.js:5:3 › tablet viewport 768x1024 (778ms)
+  ok 56 [chromium] › tests\17-responsive.spec.js:5:3 › mobile viewport 390x844 (660ms)
+  ok 57 [chromium] › tests\20-seed.spec.js:3:1 › seed for agent exploration (727ms)
+  ok 58 [chromium] › tests\21-end-to-end.spec.js:3:1 › search to checkout @e2e (1.1s)
+  ok 59 [chromium] › tests\22-design-techniques.spec.js:8:5 › Boundary values for quantity › quantity 0 is rejected (920ms)
+  ok 60 [chromium] › tests\22-design-techniques.spec.js:8:5 › Boundary values for quantity › quantity 1 is accepted (1.0s)
+  ok 61 [chromium] › tests\22-design-techniques.spec.js:8:5 › Boundary values for quantity › quantity 2 is accepted (844ms)
+  ok 62 [chromium] › tests\22-design-techniques.spec.js:8:5 › Boundary values for quantity › quantity 4 is accepted (966ms)
+  ok 63 [chromium] › tests\22-design-techniques.spec.js:8:5 › Boundary values for quantity › quantity 5 is accepted (860ms)
+  ok 64 [chromium] › tests\22-design-techniques.spec.js:8:5 › Boundary values for quantity › quantity 6 is rejected (907ms)
+  ok 65 [chromium] › tests\22-design-techniques.spec.js:22:3 › Decision table: item selected and quantity valid › R1 no item, valid quantity: cannot update (690ms)
+  ok 66 [chromium] › tests\22-design-techniques.spec.js:26:3 › Decision table: item selected and quantity valid › R2 no item, invalid quantity: cannot update (735ms)
+  ok 67 [chromium] › tests\22-design-techniques.spec.js:30:3 › Decision table: item selected and quantity valid › R3 item selected, valid quantity: cart updates (760ms)
+  ok 68 [chromium] › tests\22-design-techniques.spec.js:35:3 › Decision table: item selected and quantity valid › R4 item selected, invalid quantity: cart unchanged (892ms)
+  ok 69 [chromium] › tests\22-design-techniques.spec.js:42:1 › state transition: empty, added, updated, removed, empty (904ms)
+  ok 70 [chromium] › tests\23-mcp-generated.spec.js:4:1 › searching for Mouse shows exactly one product (775ms)
+  ok 71 [chromium] › tests\agents\search-cart.spec.js:19:3 › Search and cart › search for an existing product (750ms)
+  ok 72 [chromium] › tests\agents\search-cart.spec.js:26:3 › Search and cart › empty search shows every product (855ms)
+  ok 73 [chromium] › tests\agents\search-cart.spec.js:35:3 › Search and cart › quantity 5 is accepted (upper boundary) (798ms)
+  ok 74 [chromium] › tests\agents\search-cart.spec.js:42:3 › Search and cart › quantity 6 is rejected (above upper boundary) (818ms)
+  ok 75 [chromium] › tests\agents\search-cart.spec.js:49:3 › Search and cart › quantity 0 is rejected (below lower boundary) (905ms)
+
+
+  1) [chromium] › tests\01-first.spec.js:3:1 › homepage opens ──────────────────────────────────────
+
+    Error: expect(page).toHaveTitle(expected) failed
+
+    Expected: "ShopLab Store"
+    Received: "ShopLab"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveTitle" with timeout 5000ms
+        13 × locator resolved to <html lang="en">…</html>
+           - unexpected value "ShopLab"
+
+
+      3 | test('homepage opens', async ({ page }) => {
+      4 |   await page.goto('/');
+    > 5 |   await expect(page).toHaveTitle('ShopLab Store');
+        |                      ^
+      6 |   await expect(page.getByRole('heading', { name: 'ShopLab' })).toBeVisible();
+      7 | });
+      8 |
+        at C:\Users\Abdullah Khan\Desktop\Studies\AST\Lab\Playwright Lab\shoplab\tests\01-first.spec.js:5:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\..\..\..\..\AppData\Local\Temp\claude\s\829028278762\scratchpad\exp\ci-fail-results\01-first-homepage-opens-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\..\..\..\..\AppData\Local\Temp\claude\s\829028278762\scratchpad\exp\ci-fail-results\01-first-homepage-opens-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\..\..\..\..\AppData\Local\Temp\claude\s\829028278762\scratchpad\exp\ci-fail-results\01-first-homepage-opens-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\..\..\..\..\AppData\Local\Temp\claude\s\829028278762\scratchpad\exp\ci-fail-results\01-first-homepage-opens-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\..\..\..\..\AppData\Local\Temp\claude\s\829028278762\scratchpad\exp\ci-fail-results\01-first-homepage-opens-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\01-first.spec.js:3:1 › homepage opens ───────────────────────────────────────
+  74 passed (1.2m)

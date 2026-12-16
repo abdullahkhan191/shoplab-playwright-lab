@@ -1,0 +1,11 @@
+--- before repair
++++ after repair
+@@ -13,7 +13,7 @@
+ 
+   const setQuantity = async (page, value) => {
+     await page.getByRole('spinbutton', { name: 'Quantity' }).fill(value);
+-    await page.getByRole('button', { name: 'Update basket' }).click();
++    await page.getByRole('button', { name: 'Update cart' }).click();
+   };
+ 
+   test('search for an existing product', async ({ page }) => {

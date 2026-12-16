@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShopLab</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>ShopLab</h1>
+    <nav>
+      <a href="/help">Help</a>
+      <a href="/accounts">Account</a>
+      <a href="/help" target="_blank">Open help tab</a>
+    </nav>
+  </header>
+
+  <p class="offer" title="Free demo delivery on every order">Special offer</p>
+
+  <main>
+    <section class="panel" id="catalog">
+      <h2>Products</h2>
+      <form id="search-form">
+        <input id="search" type="search" placeholder="Search products" aria-label="Search products">
+        <button type="submit">Search</button>
+      </form>
+      <div class="filters">
+        <label><input type="checkbox" id="budget"> Under Rs. 5,000</label>
+        <label>Sort
+          <select id="sort">
+            <option value="">Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+          </select>
+        </label>
+      </div>
+      <p id="status" role="status"></p>
+      <div id="products" data-testid="products"></div>
+    </section>
+
+    <section class="panel" id="cart">
+      <h2>Cart</h2>
+      <p>Item: <span id="selected">None</span></p>
+      <p>Quantity in cart: <span id="count">0</span></p>
+      <div class="row">
+        <label for="qty">Quantity</label>
+        <input id="qty" type="number" min="1" max="5" value="1">
+        <button type="button" id="update" disabled>Update cart</button>
+      </div>
+      <p id="qty-error" role="alert"></p>
+      <p>Total: <span id="total">Rs. 0</span></p>
+      <div class="row">
+        <button type="button" id="remove" disabled>Remove item</button>
+        <button type="button" id="checkout" disabled>Checkout</button>
+      </div>
+      <p id="order"></p>
+    </section>
+
+    <section class="panel" id="login">
+      <h2>Sign in</h2>
+      <form id="login-form">
+        <label>Email <input id="email" type="email" required></label>
+        <label>Password <input id="password" type="password" required></label>
+        <button type="submit">Login</button>
+        <button type="button" id="logout" hidden>Logout</button>
+      </form>
+      <p id="login-message" role="status"></p>
+    </section>
+
+    <section class="panel" id="tools">
+      <h2>Practice tools</h2>
+      <label>Upload note <input id="note" type="file"></label>
+      <p>Selected file: <span id="filename">none</span></p>
+      <div class="row">
+        <button type="button" id="confirm">Confirm action</button>
+        <span id="confirmation"></span>
+      </div>
+      <p><a href="/receipt.txt" download="receipt.txt">Download receipt</a></p>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

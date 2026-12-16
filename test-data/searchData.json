@@ -1,0 +1,6 @@
+[
+  { "term": "Laptop",   "count": 1, "message": "" },
+  { "term": "Mouse",    "count": 1, "message": "" },
+  { "term": "Keyboard", "count": 1, "message": "" },
+  { "term": "Camera",   "count": 0, "message": "No products found" }
+]

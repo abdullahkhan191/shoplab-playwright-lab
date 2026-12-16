@@ -1,0 +1,5 @@
+[
+  { "email": "student@example.com", "password": "Test123",  "expected": "Welcome, Student" },
+  { "email": "student@example.com", "password": "Wrong123", "expected": "Invalid credentials" },
+  { "email": "other@example.com",   "password": "Test123",  "expected": "Invalid credentials" }
+]

@@ -1,0 +1,8 @@
+[
+  { "value": "0", "valid": false },
+  { "value": "1", "valid": true },
+  { "value": "2", "valid": true },
+  { "value": "4", "valid": true },
+  { "value": "5", "valid": true },
+  { "value": "6", "valid": false }
+]

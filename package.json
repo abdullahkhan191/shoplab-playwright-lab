@@ -1,0 +1,15 @@
+{
+  "name": "shoplab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShopLab demo shop and its Playwright tests",
+  "scripts": {
+    "start": "node server.js",
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}

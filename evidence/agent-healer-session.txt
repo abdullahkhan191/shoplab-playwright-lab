@@ -1,0 +1,227 @@
+## test_run
+
+Running 5 tests using 1 worker
+  ok 1 [id=355e93abb91a7ec5ba67-39ccbf55af1d5426f4ce] [project=chromium] › tests\agents\search-cart.spec.js:19:3 › Search and cart › search for an existing product (1.3s)
+  ok 2 [id=355e93abb91a7ec5ba67-b0414a5c59813d9686e8] [project=chromium] › tests\agents\search-cart.spec.js:26:3 › Search and cart › empty search shows every product (1.0s)
+  x  3 [id=355e93abb91a7ec5ba67-17d0c1b01614e53aae24] [project=chromium] › tests\agents\search-cart.spec.js:35:3 › Search and cart › quantity 5 is accepted (upper boundary) (31.2s)
+  x  4 [id=355e93abb91a7ec5ba67-7477e63249074562d8b2] [project=chromium] › tests\agents\search-cart.spec.js:42:3 › Search and cart › quantity 6 is rejected (above upper boundary) (30.8s)
+  x  5 [id=355e93abb91a7ec5ba67-ef29871e2036a8842353] [project=chromium] › tests\agents\search-cart.spec.js:49:3 › Search and cart › quantity 0 is rejected (below lower boundary) (31.0s)
+  1) [id=355e93abb91a7ec5ba67-17d0c1b01614e53aae24] [project=chromium] › tests\agents\search-cart.spec.js:35:3 › Search and cart › quantity 5 is accepted (upper boundary) 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Update basket' })
+
+
+      14 |   const setQuantity = async (page, value) => {
+      15 |     await page.getByRole('spinbutton', { name: 'Quantity' }).fill(value);
+    > 16 |     await page.getByRole('button', { name: 'Update basket' }).click();
+         |                                                               ^
+      17 |   };
+      18 |
+      19 |   test('search for an existing product', async ({ page }) => {
+        at setQuantity (C:\Users\Abdullah Khan\Desktop\Studies\AST\Lab\Playwright Lab\shoplab\tests\agents\search-cart.spec.js:16:63)
+        at C:\Users\Abdullah Khan\Desktop\Studies\AST\Lab\Playwright Lab\shoplab\tests\agents\search-cart.spec.js:37:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\agents-search-cart-Search--1e364-is-accepted-upper-boundary--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\agents-search-cart-Search--1e364-is-accepted-upper-boundary--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\agents-search-cart-Search--1e364-is-accepted-upper-boundary--chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\agents-search-cart-Search--1e364-is-accepted-upper-boundary--chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\agents-search-cart-Search--1e364-is-accepted-upper-boundary--chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [id=355e93abb91a7ec5ba67-7477e63249074562d8b2] [project=chromium] › tests\agents\search-cart.spec.js:42:3 › Search and cart › quantity 6 is rejected (above upper boundary) 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Update basket' })
+
+
+      14 |   const setQuantity = async (page, value) => {
+      15 |     await page.getByRole('spinbutton', { name: 'Quantity' }).fill(value);
+    > 16 |     await page.getByRole('button', { name: 'Update basket' }).click();
+         |                                                               ^
+      17 |   };
+      18 |
+      19 |   test('search for an existing product', async ({ page }) => {
+        at setQuantity (C:\Users\Abdullah Khan\Desktop\Studies\AST\Lab\Playwright Lab\shoplab\tests\agents\search-cart.spec.js:16:63)
+        at C:\Users\Abdullah Khan\Desktop\Studies\AST\Lab\Playwright Lab\shoplab\tests\agents\search-cart.spec.js:44:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\agents-search-cart-Search--32ca6-ected-above-upper-boundary--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\agents-search-cart-Search--32ca6-ected-above-upper-boundary--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\agents-search-cart-Search--32ca6-ected-above-upper-boundary--chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\agents-search-cart-Search--32ca6-ected-above-upper-boundary--chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\agents-search-cart-Search--32ca6-ected-above-upper-boundary--chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [id=355e93abb91a7ec5ba67-ef29871e2036a8842353] [project=chromium] › tests\agents\search-cart.spec.js:49:3 › Search and cart › quantity 0 is rejected (below lower boundary) 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Update basket' })
+
+
+      14 |   const setQuantity = async (page, value) => {
+      15 |     await page.getByRole('spinbutton', { name: 'Quantity' }).fill(value);
+    > 16 |     await page.getByRole('button', { name: 'Update basket' }).click();
+         |                                                               ^
+      17 |   };
+      18 |
+      19 |   test('search for an existing product', async ({ page }) => {
+        at setQuantity (C:\Users\Abdullah Khan\Desktop\Studies\AST\Lab\Playwright Lab\shoplab\tests\agents\search-cart.spec.js:16:63)
+        at C:\Users\Abdullah Khan\Desktop\Studies\AST\Lab\Playwright Lab\shoplab\tests\agents\search-cart.spec.js:51:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\agents-search-cart-Search--5bd8a-ected-below-lower-boundary--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\agents-search-cart-Search--5bd8a-ected-below-lower-boundary--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\agents-search-cart-Search--5bd8a-ected-below-lower-boundary--chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\agents-search-cart-Search--5bd8a-ected-below-lower-boundary--chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\agents-search-cart-Search--5bd8a-ected-below-lower-boundary--chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3 failed
+    [id=355e93abb91a7ec5ba67-17d0c1b01614e53aae24] [project=chromium] › tests\agents\search-cart.spec.js:35:3 › Search and cart › quantity 5 is accepted (upper boundary) 
+    [id=355e93abb91a7ec5ba67-7477e63249074562d8b2] [project=chromium] › tests\agents\search-cart.spec.js:42:3 › Search and cart › quantity 6 is rejected (above upper boundary) 
+    [id=355e93abb91a7ec5ba67-ef29871e2036a8842353] [project=chromium] › tests\agents\search-cart.spec.js:49:3 › Search and cart › quantity 0 is rejected (below lower boundary) 
+  2 passed (1.8m)
+
+## test_debug
+
+Running 1 test using 1 worker
+### Paused on error:
+TimeoutError: locator.click: Timeout 5000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Update basket' })
+
+
+### Page state
+- Page URL: http://127.0.0.1:3000/
+- Page Title: ShopLab
+- Page Snapshot:
+```yaml
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - heading "ShopLab" [level=1] [ref=e3]
+    - navigation [ref=e4]:
+      - link "Help" [ref=e5] [cursor=pointer]:
+        - /url: help
+      - link "Account" [ref=e6] [cursor=pointer]:
+        - /url: accounts
+      - link "Open help tab" [ref=e7] [cursor=pointer]:
+        - /url: help
+  - paragraph [ref=e8]: Special offer
+  - main [ref=e9]:
+    - generic [ref=e10]:
+      - heading "Products" [level=2] [ref=e11]
+      - generic [ref=e12]:
+        - searchbox "Search products" [ref=e13]
+        - button "Search" [ref=e14] [cursor=pointer]
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - checkbox "Under Rs. 5,000" [ref=e17]
+          - text: Under Rs. 5,000
+        - generic [ref=e18]:
+          - text: Sort
+          - combobox "Sort" [ref=e19]:
+            - option "Featured" [selected]
+            - 'option "Price: Low to High"'
+            - 'option "Price: High to Low"'
+      - status
+      - generic [ref=e20]:
+        - article [ref=e21]:
+          - heading "Laptop" [level=3] [ref=e22]
+          - paragraph [ref=e23]: Rs. 50,000
+          - button "Add to cart" [ref=e24] [cursor=pointer]
+        - article [ref=e25]:
+          - heading "Mouse" [level=3] [ref=e26]
+          - paragraph [ref=e27]: Rs. 1,500
+          - button "Add to cart" [ref=e28] [cursor=pointer]
+        - article [ref=e29]:
+          - heading "Keyboard" [level=3] [ref=e30]
+          - paragraph [ref=e31]: Rs. 3,000
+          - button "Add to cart" [ref=e32] [cursor=pointer]
+    - generic [ref=e33]:
+      - heading "Cart" [level=2] [ref=e34]
+      - paragraph [ref=e35]: "Item: Mouse"
+      - paragraph [ref=e36]: "Quantity in cart: 1"
+      - generic [ref=e37]:
+        - generic [ref=e38]: Quantity
+        - spinbutton "Quantity" [active] [ref=e39]: "5"
+        - button "Update cart" [ref=e40] [cursor=pointer]
+      - alert [ref=e41]
+      - paragraph [ref=e42]: "Total: Rs. 1,500"
+      - generic [ref=e43]:
+        - button "Remove item" [ref=e44] [cursor=pointer]
+        - button "Checkout" [ref=e45] [cursor=pointer]
+      - paragraph
+    - generic [ref=e46]:
+      - heading "Sign in" [level=2] [ref=e47]
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - text: Email
+          - textbox "Email" [required] [ref=e50]
+        - generic [ref=e51]:
+          - text: Password
+          - textbox "Password" [required] [ref=e52]
+        - button "Login" [ref=e53] [cursor=pointer]
+      - status
+    - generic [ref=e54]:
+      - heading "Practice tools" [level=2] [ref=e55]
+      - generic [ref=e56]:
+        - text: Upload note
+        - button "Upload note" [ref=e57]
+      - paragraph [ref=e58]: "Selected file: none"
+      - button "Confirm action" [ref=e60] [cursor=pointer]
+      - paragraph [ref=e61]:
+        - link "Download receipt" [ref=e62] [cursor=pointer]:
+          - /url: receipt.txt
+```
+
+### Task
+Try recovering from the error prior to continuing
+
+## browser_generate_locator
+### Result
+locator('#update')
+### Page
+- Page URL: http://127.0.0.1:3000/
+- Page Title: ShopLab
+
